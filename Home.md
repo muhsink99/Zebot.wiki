@@ -1,10 +1,6 @@
 # Welcome to the Zebot wiki!
 
-Zebot is a Discord bot designed to handle various tasks. These primarily include: 
-* Music streaming 
-* OPGG stats [EUW only, will expand on later on] 
-* Displaying user information (name, date of creation, etc...) 
-* As well as a bunch of random stuff like rolling a random number between 1 and 999. 
+This wiki contains the commands that the bot can currently use. 
 
 ## **Commands:** 
 ### Music streaming commands: 
